@@ -3,109 +3,6 @@ VERSION:2.0
 PRODID:kalender.digital
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:KDIG1258223376
-DTSTART:20251128T183000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251128T223000Z
-LOCATION:Irrlicht e.V. -Weltenschmiede
-SUMMARY:Friday is Highday english (Public / Blue und Green Room)
-CLASS:PUBLIC
-DESCRIPTION:Our popular \"little game day.\"\nOn the last Friday of every m
- onth\, Friday becomes High Day. The best way to end the week and start the
-  weekend... because... Friday is High Day!
-CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
-CREATED:20250828T174058Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1382484845
-DTSTART:20251128T183000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251128T223000Z
-SUMMARY:D&D Gastspiel Lord Helmchen
-ATTENDEE:Michael
-CLASS:PUBLIC
-CATEGORIES:Intern,Roter Raum
-CREATED:20251102T170928Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1603783381
-DTSTART:20251129T130000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251129T210000Z
-SUMMARY:Der Harte Kern
-ATTENDEE:Fokus
-CLASS:PUBLIC
-DESCRIPTION:Rollenspiel
-CATEGORIES:Intern,Roter Raum
-CREATED:20251127T144833Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1562933491
-DTSTART:20251130T110000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251130T190000Z
-SUMMARY:Darker Ages
-ATTENDEE:Thomas Steffens
-CLASS:PUBLIC
-CATEGORIES:Intern,Grüner Raum
-CREATED:20251122T164252Z
-LAST-MODIFIED:20251124T140653Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1353997587
-DTSTART:20251130T120000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251130T170000Z
-LOCATION:Weltenschmeide
-SUMMARY:You Wake Up
-ATTENDEE:Oytun
-CLASS:PUBLIC
-CATEGORIES:Intern,Roter Raum
-CREATED:20251019T150034Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1375912335
-DTSTART:20251130T150000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251130T190000Z
-SUMMARY:Fantastischer Leseabend
-ATTENDEE:Patrick
-CLASS:PUBLIC
-DESCRIPTION:In alter Tradition unseres Vereins soll es wieder einen (Vor-) 
- Leseabend in der WeltenSchmiede geben. Wir möchten uns gemeinsam mit euch
-  treffen um euren mitgebrachten\, fantastischen Geschichten zu lauschen. O
- b selbst geschrieben\, oder einfach euer aktuelles Lieblingsbuch\, alle si
- nd dazu eingeladen in der Weltenschmiede einen angenehmen Abend zu verbrin
- gen. Wenn ihr also gerne eine Geschichte vortragen möchtet\, die euch am 
- Herzen liegt\, findet ihr hier die entsprechenden Ohren. Und wenn ihr gern
- e Geschichten hört\, dann findet ihr hier die Vorleser.\n\nHast Du Lust? 
- Dann komm zum (Vor-)LeseAbend einfach am 29. März 2020 von 16:00 bis ca. 
- 20:00 Uhr vorbei und lasse Deine Gedanken durch neue Welten streifen.\n\nM
- öchtest Du etwas vorlesen? Bring Dein Buch einfach mit. Deine Geschichte 
- sollte\, dem Vereinsmotto getreu\, die \"fantastische Kultur\" streifen un
- d in 2-30 Minuten vorgetragen sein.\n\nEintritt ist frei.
-CATEGORIES:Öffentlich,Blauer Raum
-CREATED:20251030T205812Z
-LAST-MODIFIED:20251030T215729Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1626882955
-DTSTART:20251130T170000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251130T200000Z
-SUMMARY:Brettspiel.
-CLASS:PUBLIC
-CATEGORIES:Intern,Roter Raum
-CREATED:20251130T115511Z
-END:VEVENT
-BEGIN:VEVENT
 UID:KDIG324903303
 DTSTART:20251201T183000Z
 SEQUENCE:0
@@ -8364,18 +8261,6 @@ CATEGORIES:Intern,Blauer Raum
 CREATED:20261031T212645Z
 END:VEVENT
 BEGIN:VEVENT
-UID:KDIG4394312956
-DTSTART:20261201T173000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20261201T220000Z
-SUMMARY:WFRP - Der Innere Feind (intern / roter Raum)
-ATTENDEE:Martin F
-CLASS:PUBLIC
-CATEGORIES:Intern,Roter Raum
-CREATED:20261102T133316Z
-END:VEVENT
-BEGIN:VEVENT
 UID:KDIG4522979791
 DTSTART:20261201T183000Z
 SEQUENCE:0
@@ -8476,6 +8361,19 @@ DESCRIPTION:Alt bis Jung – Brettspielsonntag: Ein bunter Spieletag\, perf
  n sind.
 CATEGORIES:Intern,Blauer Raum
 CREATED:20261117T143955Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4609201499
+DTSTART:20261206T120000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20261206T180000Z
+SUMMARY:Tabletop
+ATTENDEE:Emily & Phil
+CLASS:PUBLIC
+CATEGORIES:Intern,Grüner Raum
+CREATED:20261129T100313Z
+LAST-MODIFIED:20261129T100324Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG3414225132
@@ -8635,22 +8533,6 @@ CATEGORIES:Intern,Roter Raum
 CREATED:20261115T182529Z
 END:VEVENT
 BEGIN:VEVENT
-UID:KDIG3414225133
-DTSTART:20261214T160000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20261214T180000Z
-SUMMARY:Spielen auf deutsch (DaF)
-ATTENDEE:Béa
-CLASS:PUBLIC
-DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
- he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
- g and practicing German language for everyday life situations while playin
- g games.
-CATEGORIES:Öffentlich,Blauer Raum
-CREATED:20260701T095030Z
-END:VEVENT
-BEGIN:VEVENT
 UID:KDIG324903357
 DTSTART:20261214T183000Z
 SEQUENCE:0
@@ -8748,22 +8630,6 @@ CREATED:20261029T220326Z
 LAST-MODIFIED:20261119T164445Z
 END:VEVENT
 BEGIN:VEVENT
-UID:KDIG3414225134
-DTSTART:20261221T160000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20261221T180000Z
-SUMMARY:Spielen auf deutsch (DaF)
-ATTENDEE:Béa
-CLASS:PUBLIC
-DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
- he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
- g and practicing German language for everyday life situations while playin
- g games.
-CATEGORIES:Öffentlich,Blauer Raum
-CREATED:20260701T095030Z
-END:VEVENT
-BEGIN:VEVENT
 UID:KDIG324903358
 DTSTART:20261221T183000Z
 SEQUENCE:0
@@ -8820,22 +8686,6 @@ DESCRIPTION:Our popular \"little game day.\"\nOn the last Friday of every m
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20260101T165102Z
 LAST-MODIFIED:20260925T173550Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG3414225135
-DTSTART:20261228T160000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20261228T180000Z
-SUMMARY:Spielen auf deutsch (DaF)
-ATTENDEE:Béa
-CLASS:PUBLIC
-DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
- he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
- g and practicing German language for everyday life situations while playin
- g games.
-CATEGORIES:Öffentlich,Blauer Raum
-CREATED:20260701T095030Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG324903359
@@ -10917,5 +10767,22 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG1878576549
+DTSTART:20291130T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20291130T213000Z
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Friday is Highday english (Public / Blue und Green Room)
+ATTENDEE:Julia Michael Lars
+CLASS:PUBLIC
+DESCRIPTION:Our popular \"little game day.\"\nOn the last Friday of every m
+ onth\, Friday becomes High Day. The best way to end the week and start the
+  weekend... because... Friday is High Day!
+CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
+CREATED:20260101T165102Z
+LAST-MODIFIED:20260925T173550Z
 END:VEVENT
 END:VCALENDAR
