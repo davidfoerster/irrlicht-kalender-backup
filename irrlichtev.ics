@@ -3,22 +3,6 @@ VERSION:2.0
 PRODID:kalender.digital
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:KDIG1258223377
-DTSTART:20251226T140000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251226T210000Z
-LOCATION:Irrlicht e.V. -Weltenschmiede
-SUMMARY:Friday is Highday english (Public / Blue und Green Room)
-CLASS:PUBLIC
-DESCRIPTION:Our popular \"little game day.\"\nOn the last Friday of every m
- onth\, Friday becomes High Day. The best way to end the week and start the
-  weekend... because... Friday is High Day!
-CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
-CREATED:20250828T174058Z
-LAST-MODIFIED:20251223T164037Z
-END:VEVENT
-BEGIN:VEVENT
 UID:KDIG948232996
 DTSTART;VALUE=DATE:20251227
 SEQUENCE:0
