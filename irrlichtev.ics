@@ -3,42 +3,6 @@ VERSION:2.0
 PRODID:kalender.digital
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:KDIG1846203976
-DTSTART;VALUE=DATE:20251228
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND;VALUE=DATE:20251229
-CLASS:PUBLIC
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-CATEGORIES:Intern,Grüner Raum
-CREATED:20251228T125501Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1837345435
-DTSTART:20251228T110000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251228T200000Z
-SUMMARY:Kerker und Drachen
-ATTENDEE:Alex C
-CLASS:PUBLIC
-CATEGORIES:Intern,Blauer Raum
-CREATED:20251227T100331Z
-LAST-MODIFIED:20251228T125450Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1846158426
-DTSTART:20251228T130000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20251228T210000Z
-SUMMARY:Mtg commander
-ATTENDEE:Steve
-CLASS:PUBLIC
-CATEGORIES:Intern,Blauer Raum
-CREATED:20251228T124824Z
-END:VEVENT
-BEGIN:VEVENT
 UID:KDIG324903307
 DTSTART:20251229T183000Z
 SEQUENCE:0
@@ -8202,6 +8166,19 @@ CREATED:20261201T124124Z
 LAST-MODIFIED:20261201T124151Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833565366
+DTSTART:20261230T100000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20261230T150000Z
+LOCATION:Weltenschmeide
+SUMMARY:Persistence Test
+ATTENDEE:Oytun
+CLASS:PUBLIC
+CATEGORIES:Intern,Roter Raum
+CREATED:20261228T171501Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871088
 DTSTART:20270101T183000Z
 SEQUENCE:0
@@ -8388,6 +8365,7 @@ DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
   Spieletreff - Kommt einfach vorbei!
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20230203T101527Z
+LAST-MODIFIED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557871089
@@ -8407,6 +8385,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791571
+DTSTART:20270208T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270208T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909455
 DTSTART:20270213T130000Z
 SEQUENCE:0
@@ -8417,6 +8412,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791572
+DTSTART:20270215T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270215T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868034
@@ -8434,6 +8446,23 @@ DESCRIPTION:Unser beliebter \"kleiner Spieletag\". \nAn jedem ersten\, drit
  hday!
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791573
+DTSTART:20270222T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270222T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576500
@@ -8468,6 +8497,23 @@ CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791574
+DTSTART:20270301T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270301T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871090
 DTSTART:20270305T183000Z
 SEQUENCE:0
@@ -8485,6 +8531,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791575
+DTSTART:20270308T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270308T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909456
 DTSTART:20270313T130000Z
 SEQUENCE:0
@@ -8495,6 +8558,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791576
+DTSTART:20270315T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270315T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868035
@@ -8523,6 +8603,23 @@ SUMMARY:Mitgliederversammlung (intern / alle Räume)
 CLASS:PUBLIC
 CATEGORIES:Intern,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20261125T165057Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791577
+DTSTART:20270322T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270322T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576501
@@ -8573,6 +8670,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20261029T220618Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791578
+DTSTART:20270329T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270329T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871091
 DTSTART:20270402T173000Z
 SEQUENCE:0
@@ -8590,6 +8704,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791579
+DTSTART:20270405T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270405T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909457
 DTSTART:20270410T120000Z
 SEQUENCE:0
@@ -8600,6 +8731,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791580
+DTSTART:20270412T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270412T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868036
@@ -8619,6 +8767,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791581
+DTSTART:20270419T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270419T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG948233012
 DTSTART;VALUE=DATE:20270424
 SEQUENCE:0
@@ -8632,6 +8797,23 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791582
+DTSTART:20270426T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270426T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576502
@@ -8649,6 +8831,23 @@ DESCRIPTION:Our popular \"little game day.\"\nOn the last Friday of every m
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20260101T165102Z
 LAST-MODIFIED:20260925T173550Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791583
+DTSTART:20270503T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270503T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557871092
@@ -8678,6 +8877,40 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791584
+DTSTART:20270510T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270510T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791585
+DTSTART:20270517T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270517T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868037
@@ -8712,6 +8945,23 @@ CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791586
+DTSTART:20270524T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270524T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG1878576503
 DTSTART:20270528T173000Z
 SEQUENCE:0
@@ -8727,6 +8977,23 @@ DESCRIPTION:Our popular \"little game day.\"\nOn the last Friday of every m
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20260101T165102Z
 LAST-MODIFIED:20260925T173550Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791587
+DTSTART:20270531T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270531T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557871093
@@ -8746,6 +9013,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791588
+DTSTART:20270607T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270607T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909459
 DTSTART:20270612T120000Z
 SEQUENCE:0
@@ -8756,6 +9040,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791589
+DTSTART:20270614T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270614T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868038
@@ -8773,6 +9074,23 @@ DESCRIPTION:Unser beliebter \"kleiner Spieletag\". \nAn jedem ersten\, drit
  hday!
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791590
+DTSTART:20270621T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270621T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576506
@@ -8807,6 +9125,23 @@ CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791591
+DTSTART:20270628T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270628T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871094
 DTSTART:20270702T173000Z
 SEQUENCE:0
@@ -8824,6 +9159,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791592
+DTSTART:20270705T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270705T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3357020193
 DTSTART:20270710T120000Z
 SEQUENCE:0
@@ -8834,6 +9186,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260624T173202Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791593
+DTSTART:20270712T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270712T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868039
@@ -8853,6 +9222,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791594
+DTSTART:20270719T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270719T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG948233015
 DTSTART;VALUE=DATE:20270724
 SEQUENCE:0
@@ -8866,6 +9252,23 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791595
+DTSTART:20270726T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270726T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576509
@@ -8885,6 +9288,23 @@ CREATED:20260101T165102Z
 LAST-MODIFIED:20260925T173550Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791596
+DTSTART:20270802T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270802T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871095
 DTSTART:20270806T173000Z
 SEQUENCE:0
@@ -8902,6 +9322,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791597
+DTSTART:20270809T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270809T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3357011706
 DTSTART:20270814T120000Z
 SEQUENCE:0
@@ -8911,6 +9348,23 @@ SUMMARY:Sommerfest (öffentlich/alle Räume)
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260624T172926Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791598
+DTSTART:20270816T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270816T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868040
@@ -8928,6 +9382,23 @@ DESCRIPTION:Unser beliebter \"kleiner Spieletag\". \nAn jedem ersten\, drit
  hday!
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791599
+DTSTART:20270823T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270823T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576513
@@ -8962,6 +9433,23 @@ CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791601
+DTSTART:20270830T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270830T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871096
 DTSTART:20270903T173000Z
 SEQUENCE:0
@@ -8979,6 +9467,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791605
+DTSTART:20270906T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270906T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909462
 DTSTART:20270911T120000Z
 SEQUENCE:0
@@ -8989,6 +9494,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791609
+DTSTART:20270913T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270913T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868041
@@ -9006,6 +9528,23 @@ DESCRIPTION:Unser beliebter \"kleiner Spieletag\". \nAn jedem ersten\, drit
  hday!
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791613
+DTSTART:20270920T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270920T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576516
@@ -9040,6 +9579,23 @@ CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791617
+DTSTART:20270927T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270927T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871097
 DTSTART:20271001T173000Z
 SEQUENCE:0
@@ -9057,6 +9613,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791622
+DTSTART:20271004T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271004T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909463
 DTSTART:20271009T120000Z
 SEQUENCE:0
@@ -9067,6 +9640,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791626
+DTSTART:20271011T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271011T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868042
@@ -9086,6 +9676,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791632
+DTSTART:20271018T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271018T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG948233018
 DTSTART;VALUE=DATE:20271023
 SEQUENCE:0
@@ -9099,6 +9706,23 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791636
+DTSTART:20271025T173000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271025T215900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576519
@@ -9118,6 +9742,23 @@ CREATED:20260101T165102Z
 LAST-MODIFIED:20260925T173550Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791639
+DTSTART:20271101T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271101T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871098
 DTSTART:20271105T183000Z
 SEQUENCE:0
@@ -9135,6 +9776,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791643
+DTSTART:20271108T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271108T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909464
 DTSTART:20271113T130000Z
 SEQUENCE:0
@@ -9145,6 +9803,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791647
+DTSTART:20271115T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271115T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868043
@@ -9162,6 +9837,23 @@ DESCRIPTION:Unser beliebter \"kleiner Spieletag\". \nAn jedem ersten\, drit
  hday!
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791651
+DTSTART:20271122T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271122T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576523
@@ -9196,6 +9888,23 @@ CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791655
+DTSTART:20271129T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271129T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4557871099
 DTSTART:20271203T183000Z
 SEQUENCE:0
@@ -9213,6 +9922,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T001008Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791659
+DTSTART:20271206T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271206T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG3319909465
 DTSTART:20271211T130000Z
 SEQUENCE:0
@@ -9223,6 +9949,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791663
+DTSTART:20271213T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271213T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557868044
@@ -9242,6 +9985,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4833791667
+DTSTART:20271220T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271220T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG948233020
 DTSTART;VALUE=DATE:20271225
 SEQUENCE:0
@@ -9255,6 +10015,23 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4833791668
+DTSTART:20271227T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20271227T225900Z
+URL:https://www.irrlicht-verein.de/www-irrlicht-verein-de/veranstaltung/
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Monday is Funday (öffentlich / alle Räume)
+ATTENDEE:Mitglieder und Gäste
+CLASS:PUBLIC
+DESCRIPTION:Monday is Funday! Die beste Art in die Woche zu starten! \nBret
+ tspiele\, Karten- und Gesellschaftsspiele liegen im Fokus. \nÖffentlicher
+  Spieletreff - Kommt einfach vorbei!
+CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
+CREATED:20261228T175906Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576526
@@ -10309,5 +11086,22 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20241223T214827Z
 LAST-MODIFIED:20250204T003122Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG1878576550
+DTSTART:20291228T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20291228T213000Z
+LOCATION:Irrlicht e.V. -Weltenschmiede
+SUMMARY:Friday is Highday english (Public / Blue und Green Room)
+ATTENDEE:Julia Michael Lars
+CLASS:PUBLIC
+DESCRIPTION:Our popular \"little game day.\"\nOn the last Friday of every m
+ onth\, Friday becomes High Day. The best way to end the week and start the
+  weekend... because... Friday is High Day!
+CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
+CREATED:20260101T165102Z
+LAST-MODIFIED:20260925T173550Z
 END:VEVENT
 END:VCALENDAR
