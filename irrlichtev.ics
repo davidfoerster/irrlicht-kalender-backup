@@ -3,32 +3,6 @@ VERSION:2.0
 PRODID:kalender.digital
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:KDIG1825084604
-DTSTART:20251231T150000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20260101T010000Z
-SUMMARY:Irrlicht Sylvester Sause
-ATTENDEE:Patrick
-CLASS:PUBLIC
-DESCRIPTION:Bringt einen eigenen Salat\, oder Gebäck mit wir feiern gemein
- sam mit Brettspielen in entspannter Atmosphäre. Beginn 16 Uhr.
-CATEGORIES:Intern,Blauer Raum,Roter Raum,Grüner Raum
-CREATED:20251225T201408Z
-END:VEVENT
-BEGIN:VEVENT
-UID:KDIG1847966048
-DTSTART:20260101T160000Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTEND:20260101T193000Z
-SUMMARY:Commander Abend
-ATTENDEE:Finn
-CLASS:PUBLIC
-CATEGORIES:Öffentlich,Blauer Raum
-CREATED:20251228T182317Z
-END:VEVENT
-BEGIN:VEVENT
 UID:KDIG1154244080
 DTSTART:20260102T183000Z
 SEQUENCE:0
@@ -8195,6 +8169,23 @@ CATEGORIES:Intern,Blauer Raum
 CREATED:20261215T190142Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864039662
+DTSTART:20270104T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270104T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG324903360
 DTSTART:20270104T183000Z
 SEQUENCE:0
@@ -8224,6 +8215,23 @@ CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864047951
+DTSTART:20270105T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270105T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4849858113
 DTSTART:20270106T170000Z
 SEQUENCE:0
@@ -8246,6 +8254,23 @@ ATTENDEE:Julia Michael Lars
 CLASS:PUBLIC
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20260620T095043Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864039663
+DTSTART:20270111T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270111T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG324903361
@@ -8275,6 +8300,23 @@ ATTENDEE:hannes\;
 CLASS:PUBLIC
 CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864047955
+DTSTART:20270112T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270112T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4849858253
@@ -8320,6 +8362,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000928Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864039664
+DTSTART:20270118T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270118T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG324903362
 DTSTART:20270118T183000Z
 SEQUENCE:0
@@ -8349,6 +8408,35 @@ CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864047959
+DTSTART:20270119T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270119T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864932153
+DTSTART:20270120T170000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270120T220000Z
+SUMMARY:D&D Märchenland
+ATTENDEE:Florian\, Finn
+CLASS:PUBLIC
+CATEGORIES:Intern,Blauer Raum
+CREATED:20270101T210259Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG948233009
 DTSTART;VALUE=DATE:20270123
 SEQUENCE:0
@@ -8362,6 +8450,23 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 CATEGORIES:Öffentlich,Blauer Raum,Roter Raum,Grüner Raum
 CREATED:20241223T214827Z
 LAST-MODIFIED:20261231T093937Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864039665
+DTSTART:20270125T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270125T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG324903363
@@ -8391,6 +8496,23 @@ ATTENDEE:hannes\;
 CLASS:PUBLIC
 CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864047962
+DTSTART:20270126T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270126T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG1878576499
@@ -8423,6 +8545,23 @@ CATEGORIES:Intern,Roter Raum
 CREATED:20261230T205212Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864039666
+DTSTART:20270201T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270201T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG324903364
 DTSTART:20270201T183000Z
 SEQUENCE:0
@@ -8451,6 +8590,23 @@ ATTENDEE:hannes\;
 CLASS:PUBLIC
 CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864047966
+DTSTART:20270202T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270202T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4557871089
@@ -8483,6 +8639,23 @@ CATEGORIES:Intern,Roter Raum
 CREATED:20261230T205236Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864039667
+DTSTART:20270208T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270208T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4833791571
 DTSTART:20270208T183000Z
 SEQUENCE:0
@@ -8510,6 +8683,23 @@ ATTENDEE:hannes\;
 CLASS:PUBLIC
 CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864047969
+DTSTART:20270209T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270209T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4849859905
@@ -8548,6 +8738,23 @@ CATEGORIES:Intern,Blauer Raum
 CREATED:20261230T192146Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864039668
+DTSTART:20270215T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270215T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4833791572
 DTSTART:20270215T183000Z
 SEQUENCE:0
@@ -8575,6 +8782,23 @@ ATTENDEE:hannes\;
 CLASS:PUBLIC
 CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864047972
+DTSTART:20270216T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270216T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4849891582
@@ -8607,6 +8831,23 @@ CATEGORIES:Öffentlich,Blauer Raum,Grüner Raum
 CREATED:20261123T000929Z
 END:VEVENT
 BEGIN:VEVENT
+UID:KDIG4864039669
+DTSTART:20270222T160000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270222T180000Z
+SUMMARY:Spielen auf deutsch (DaF)
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Blauer Raum
+CREATED:20270101T181852Z
+LAST-MODIFIED:20270101T181957Z
+END:VEVENT
+BEGIN:VEVENT
 UID:KDIG4833791573
 DTSTART:20270222T183000Z
 SEQUENCE:0
@@ -8634,6 +8875,23 @@ ATTENDEE:hannes\;
 CLASS:PUBLIC
 CATEGORIES:Intern,Blauer Raum
 CREATED:20261231T122603Z
+END:VEVENT
+BEGIN:VEVENT
+UID:KDIG4864047976
+DTSTART:20270223T183000Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTEND:20270223T203000Z
+SUMMARY:Spielen auf deutsch
+ATTENDEE:Béa
+CLASS:PUBLIC
+DESCRIPTION:Gemeinsam wollen wir Spiele spielen und gleichzeitig die deutsc
+ he Sprache in Alltagssituationen lernen und üben.\n\nEvent is for learnin
+ g and practicing German language for everyday life situations while playin
+ g games.
+CATEGORIES:Öffentlich,Grüner Raum
+CREATED:20270101T182122Z
+LAST-MODIFIED:20270101T182154Z
 END:VEVENT
 BEGIN:VEVENT
 UID:KDIG4849861531
